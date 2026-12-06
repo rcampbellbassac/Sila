@@ -1,12 +1,12 @@
 # Sila ສິລາ
 
-**A free traditional display font for Lao, Thai, Khmer and English.** Free and open source under the [SIL Open Font License 1.1](OFL.txt). **Status: beta (version 0.100).**
+**A free traditional display font for Lao, Thai, Khmer and English.** Free and open source under the [SIL Open Font License 1.1](OFL.txt). **Status: beta (version 0.110).**
 
 [Try it online](https://rcampbellbassac.github.io/Sila/) · [Download](https://github.com/rcampbellbassac/Sila/releases/latest/download/Sila.zip) · [ລາວ](#ລາວ) · [ไทย](#ไทย) · [ខ្មែរ](#ខ្មែរ)
 
 ![Specimen in Lao, Thai, Khmer and Latin](images/specimen.png)
 
-The name Sila means stone, as in carved temple inscriptions. The letters were drawn with a simulated carved stone on the thin Noto designs, inspired by temple inscriptions, Moul.
+The name Sila means stone, as in carved temple inscriptions. The letters were drawn with a simulated carved stone on the heavy Noto Serif designs, inspired by temple inscriptions, Moul.
 
 > **Beta.** This font is in beta. It was generated from Noto fonts with a simulated pen or brush, so some letters still need hand finishing. Your feedback helps make it better.
 
@@ -26,7 +26,7 @@ For websites, use the WOFF2 file.
 
 ## License and credits
 
-Designed by Robert Martin Campbell. Letters derived from Noto Sans Lao, Noto Sans Thai, Noto Sans Khmer and Noto Sans by the Noto Project Authors. Free to use, share and change under the SIL Open Font License 1.1, including for commercial work. See [FONTLOG.txt](FONTLOG.txt).
+Designed by Robert Martin Campbell. Letters derived from Noto Serif Lao, Noto Serif Thai, Noto Serif Khmer and Noto Sans by the Noto Project Authors. Free to use, share and change under the SIL Open Font License 1.1, including for commercial work. See [FONTLOG.txt](FONTLOG.txt).
 
 ---
 
@@ -34,9 +34,9 @@ Designed by Robert Martin Campbell. Letters derived from Noto Sans Lao, Noto San
 
 **ຟອນພາດຫົວແບບດັ້ງເດີມຟຣີ ສຳລັບພາສາລາວ, ໄທ, ຂະເໝນ ແລະ ອັງກິດ.**
 
-ຊື່ Sila (ສິລາ) ໝາຍເຖິງຫີນ ຄືກັບອັກສອນຈາລຶກບົນແຜ່ນຫີນຕາມວັດວາອາຮາມ. ຕົວອັກສອນຖືກວາດດ້ວຍການຈຳລອງຮອຍສະຫຼັກຫີນບົນໂຄງສ້າງຟອນ Noto ແບບບາງ ໂດຍໄດ້ແຮງບັນດານໃຈຈາກສິລາຈາລຶກ ແລະ Moul.
+ຊື່ Sila (ສິລາ) ໝາຍເຖິງຫີນ ຄືກັບອັກສອນຈາລຶກເທິງແຜ່ນຫີນຕາມວັດວາອາຮາມ. ຕົວອັກສອນຖືກແຕ້ມດ້ວຍການຈຳລອງຮອຍສະຫຼັກຫີນເທິງໂຄງສ້າງຟອນ Noto Serif ແບບໜາພິເສດ ໂດຍໄດ້ແຮງບັນດານໃຈຈາກສິລາຈາລຶກ ແລະ Moul.
 
-> ຟອນນີ້ຍັງຢູ່ໃນລຸ້ນທົດລອງ ໂດຍສ້າງຈາກຟອນ Noto ດ້ວຍການຈຳລອງລາຍເສັ້ນປາກກາ ຫຼື ຟອຍທາສີ ຕົວອັກສອນບາງຕົວຈຶ່ງຍັງຕ້ອງປັບແຕ່ງເພີ່ມເຕີມ ຄຳແນະນຳຂອງທ່ານຈະຊ່ວຍໃຫ້ຟອນນີ້ດີຂຶ້ນ.
+> ຟອນນີ້ຍັງຢູ່ໃນລຸ້ນທົດລອງ ໂດຍສ້າງຈາກຟອນ Noto ດ້ວຍການຈຳລອງລາຍເສັ້ນປາກກາ ຫຼື ພູ່ກັນ ຕົວອັກສອນບາງຕົວຈຶ່ງຍັງຕ້ອງປັບແຕ່ງເພີ່ມເຕີມ ຄຳແນະນຳຂອງທ່ານຈະຊ່ວຍໃຫ້ຟອນນີ້ດີຂຶ້ນ.
 
 1. ດາວໂຫຼດໄຟລ໌ zip ຈາກລຸ້ນຫຼ້າສຸດ.
 2. ແຕກໄຟລ໌ zip ແລ້ວເປີດໄຟລ໌ TTF.
@@ -50,9 +50,9 @@ Designed by Robert Martin Campbell. Letters derived from Noto Sans Lao, Noto San
 
 ## ไทย
 
-**ฟอนต์พาดหัวแนวอนุรักษ์นิยมฟรี สำหรับภาษาลาว ไทย เขมร และอังกฤษ**
+**ฟอนต์พาดหัวแนวดั้งเดิมฟรี สำหรับภาษาลาว ไทย เขมร และอังกฤษ**
 
-ชื่อ Sila (ສິລາ) หมายถึงศิลาหรือหิน สื่อถึงอักษรจารึกที่สลักลงบนหินตามวัดและปราสาท ตัวอักษรวาดขึ้นด้วยการจำลองรอยสลักหินบนโครงสร้างฟอนต์ Noto แบบบาง ได้แรงบันดาลใจจากศิลาจารึกและ Moul
+ชื่อ Sila (ສິລາ) หมายถึงศิลาหรือหิน สื่อถึงอักษรจารึกที่สลักลงบนหินตามวัดและปราสาท ตัวอักษรวาดขึ้นด้วยการจำลองรอยสลักหินบนโครงสร้างฟอนต์ Noto Serif แบบหนาพิเศษ ได้แรงบันดาลใจจากศิลาจารึกและ Moul
 
 > ฟอนต์นี้อยู่ในรุ่นทดสอบ สร้างขึ้นจากฟอนต์ Noto ด้วยการจำลองเส้นปากกาหรือพู่กัน ตัวอักษรบางตัวจึงยังต้องเก็บรายละเอียดด้วยมือเพิ่มเติม ความคิดเห็นของคุณจะช่วยให้ฟอนต์นี้ดียิ่งขึ้น
 
@@ -70,7 +70,7 @@ Designed by Robert Martin Campbell. Letters derived from Noto Sans Lao, Noto San
 
 **ពុម្ពអក្សរក្បាច់បែបបុរាណឥតគិតថ្លៃ សម្រាប់ភាសាឡាវ ថៃ ខ្មែរ និងអង់គ្លេស។**
 
-ឈ្មោះ Sila (ສິລາ) មានន័យថាថ្ម ដូចជាសិលាចារឹកឆ្លាក់លើថ្មតាមប្រាសាទ។ តួអក្សរត្រូវបានគូរដោយត្រាប់តាមស្នាមឆ្លាក់ថ្មនៅលើទម្រង់ស្ដើងនៃពុម្ពអក្សរ Noto ដោយទទួលការបំផុសគំនិតពីសិលាចារឹកតាមប្រាសាទ និង Moul។
+ឈ្មោះ Sila (ສິລາ) មានន័យថាថ្ម ដូចជាសិលាចារឹកឆ្លាក់លើថ្មតាមប្រាសាទ។ តួអក្សរត្រូវបានគូរដោយត្រាប់តាមស្នាមឆ្លាក់ថ្មនៅលើទម្រង់ក្រាស់ខ្លាំងនៃពុម្ពអក្សរ Noto Serif ដោយទទួលការបំផុសគំនិតពីសិលាចារឹកតាមប្រាសាទ និង Moul។
 
 > ពុម្ពអក្សរនេះស្ថិតក្នុងកំណែសាកល្បងនៅឡើយ។ វាត្រូវបានបង្កើតឡើងពីពុម្ពអក្សរ Noto ដោយប្រើបច្ចេកទេសត្រាប់តាមគំនូសប៊ិច ឬជក់ ដូច្នេះអក្សរខ្លះនៅត្រូវការកែសម្រួលដោយដៃបន្ថែមទៀត។ មតិយោបល់របស់អ្នកជួយឱ្យពុម្ពអក្សរនេះកាន់តែប្រសើរឡើង។
 
